@@ -15,7 +15,7 @@ Injectivity is not assumed. The exponent is sharp, and the endpoint $p=3K/(K-1)$
 - *Method.* The proof extends the planar $L^2$-projection method of Agazzi et al. ([arXiv:2609.28311](https://arxiv.org/abs/2609.28311), Lemmas 3–4 and the proof of Theorem 1).
 - *Not covered.* Gehring's 1973 formulation for quasiconformal mappings uses the maximal dilatation $M$ and the exponent $3\sqrt M/(\sqrt M-1)$, which is in general larger than what the outer-dilatation bound gives. Starting exponents below 3 (Martin, [arXiv:1311.0899](https://arxiv.org/abs/1311.0899), §6) and dimensions $n\ge4$ are also outside the paper.
 
-[Paper (PDF)](paper/quasiregular-sharp-integrability-3d.pdf) · [Manuscript (Markdown, Chinese)](manuscript/quasiregular-sharp-integrability-3d.md) · [Verification record](verification/README.md)
+[Zenodo (DOI 10.5281/zenodo.25513162)](https://doi.org/10.5281/zenodo.25513162) · [Paper (PDF)](paper/quasiregular-sharp-integrability-3d.pdf) · [Manuscript (Markdown, Chinese)](manuscript/quasiregular-sharp-integrability-3d.md) · [Verification record](verification/README.md)
 
 The manuscript is in Chinese with an English abstract.
 
@@ -56,7 +56,7 @@ In our project this problem is rated **105/120, layer 6-low**. This is the scree
 
 ## How to cite
 
-Shuo Zhang, *Sharp higher integrability of quasiregular mappings in dimension three*, preprint, version 1.0, Zenodo, 2026. https://github.com/SRestia/quasiregular-sharp-integrability-3d
+Shuo Zhang, *Sharp higher integrability of quasiregular mappings in dimension three*, preprint, version 1.0, Zenodo, 2026. [doi:10.5281/zenodo.25513162](https://doi.org/10.5281/zenodo.25513162) (all versions: [doi:10.5281/zenodo.25513161](https://doi.org/10.5281/zenodo.25513161)).
 
 ## Building the PDF
 
