@@ -1,74 +1,74 @@
-# 三维拟正则映射的锐高阶可积指数
+# Sharp higher integrability of quasiregular mappings in dimension three
 
-Shuo Zhang（独立研究者，ORCID 0009-0001-3612-7703）· 2026 年 12 月 22 日预印本
+Shuo Zhang (independent researcher, ORCID 0009-0001-3612-7703) · Preprint, 22 December 2026
 
 **Abstract.** Let $\Omega\subset\mathbb R^3$ be open, $K>1$, and let $f\in W^{1,3}_{\rm loc}(\Omega,\mathbb R^3)$ satisfy $|Df|^3\le K\det Df$ almost everywhere, with $|\cdot|$ the operator norm. We prove that $f\in W^{1,p}_{\rm loc}$ for every $p<3K/(K-1)$. Injectivity is not assumed, and the exponent is sharp. This is the three-dimensional case of the sharp higher-integrability conjecture for quasiregular mappings with bounded outer dilatation. The proof extends the planar $L^2$-projection method of Agazzi et al. to three simultaneous scalar projections paired with cofactors.
 
-**定理.** 设 $\Omega\subset\mathbb R^3$ 为开集，$K>1$，$f\in W^{1,3}_{\rm loc}(\Omega,\mathbb R^3)$，且几乎处处
+**Theorem.** Let $\Omega\subset\mathbb R^3$ be open, $K>1$ and $f\in W^{1,3}_{\rm loc}(\Omega,\mathbb R^3)$, and suppose that almost everywhere
 $$
  |Df|^3\le K\det Df .
 $$
-这里 $|A|$ 是欧氏算子范数，$K$ 是外伸缩上界。则
+Here $|A|$ is the Euclidean operator norm and $K$ is an upper bound for the outer dilatation. Then
 $$
  f\in W^{1,p}_{\rm loc}(\Omega,\mathbb R^3)
  \qquad\left(1\le p<P_K:=\frac{3K}{K-1}\right).
 $$
-无需单射性。一般不能取 $p=P_K$。
+Injectivity is not needed. In general one cannot take $p=P_K$.
 
-我们用 [1, Lemmas 3–4 及 Theorem 1 的证明] 的平面投影思路，对三个分量同时作投影。关键是将三维余子式与投影变分项配对，使所得函数在周期梯度上积分非负，同时在正行列式矩阵上有足够强的上界。只用零平均梯度情形。
+We follow the planar projection idea of [1, Lemmas 3–4 and the proof of Theorem 1] and project the three components simultaneously. The key point is to pair three-dimensional cofactors with the variational terms of the projections, so that the resulting function has nonnegative integral on periodic gradients and at the same time satisfies a sufficiently strong upper bound on matrices of positive determinant. Only the case of gradients with zero mean is used.
 
-**与已有猜想的关系。** 在自然起点 $f\in W^{1,n}_{\rm loc}$ 和外伸缩条件 $|Df|^n\le K\det Df$ 下，[4, 式 (1.6)] 把锐指数 $nK/(K-1)$ 列为著名猜想，定理即其 $n=3$ 情形。二维情形由 Astala [5] 证明。有两种提法不在本文范围内。其一，Gehring [6] 对拟共形映射用传统最大伸缩 $M$ 提出的指数在三维为 $3\sqrt M/(\sqrt M-1)$，一般大于由外伸缩得到的 $3M/(M-1)$。其二，[2, §6] 的猜想允许初始指数低于 $3$。
+**Relation to the existing conjecture.** Under the natural starting assumption $f\in W^{1,n}_{\rm loc}$ and the outer dilatation condition $|Df|^n\le K\det Df$, [4, Eq. (1.6)] records the sharp exponent $nK/(K-1)$ as a well-known conjecture. The theorem is its case $n=3$. The two-dimensional case was proved by Astala [5]. Two other formulations are outside the scope of this paper. First, the exponent proposed by Gehring [6] for quasiconformal mappings in terms of the traditional maximal dilatation $M$ is $3\sqrt M/(\sqrt M-1)$ in dimension three, which is in general larger than the exponent $3M/(M-1)$ obtained from the outer dilatation. Second, the conjecture in [2, §6] allows the initial exponent to be below $3$.
 
-记 $A_i$ 为矩阵的行，视为向量，$Du$ 的行为 $\nabla u_i$。用 $\|\cdot\|_F$ 和 $\langle\cdot,\cdot\rangle$ 表示 Frobenius 范数和内积。$\operatorname{cof}Z$ 的行为 $z_2\times z_3,z_3\times z_1,z_1\times z_2$。
+Write $A_i$ for the rows of a matrix, regarded as vectors. The rows of $Du$ are $\nabla u_i$. We use $\|\cdot\|_F$ and $\langle\cdot,\cdot\rangle$ for the Frobenius norm and inner product. The rows of $\operatorname{cof}Z$ are $z_2\times z_3,z_3\times z_1,z_1\times z_2$.
 
-## 1. 标量投影
+## 1. Scalar projection
 
-在任意边长的三维平坦立方环面 $T$ 上，设 $v\in W^{1,2}(T)\cap C(T)$。令 $w$ 为 $v$ 到下列集合的 $L^2$ 投影，
+Let $T$ be a three-dimensional flat cubic torus of arbitrary side length, and let $v\in W^{1,2}(T)\cap C(T)$. Let $w$ be the $L^2$ projection of $v$ onto the set
 $$
  \mathcal C=\{\eta\in W^{1,\infty}(T):|\nabla\eta|\le1\ \text{a.e.}\}.
 $$
-此集非空、凸且闭。事实上，$L^2$ 收敛给出均值有界，结合代表元的共同 Lipschitz 界，可取一致收敛子列。写 $h=v-w$，有
+This set is nonempty, convex and closed. Indeed, $L^2$ convergence gives bounded means, and together with the common Lipschitz bound for the representatives this yields a uniformly convergent subsequence. Writing $h=v-w$, we have
 $$
  \int_T h(\eta-w)\le0\qquad(\eta\in\mathcal C).
 $$
-我们断言
+We claim that
 $$
- \nabla w=\nabla v\ \text{或}\ |\nabla w|=1\quad\text{a.e.},
+ \nabla w=\nabla v\ \text{or}\ |\nabla w|=1\quad\text{a.e.},
  \qquad \int_T\nabla w\cdot(\nabla v-\nabla w)\ge0. \tag{1}
 $$
 
-在 $\{h=0\}$ 上第一式由弱梯度局部性成立。若 $h(x_0)>0$，$w$ 在 $x_0$ 可微且 $|\nabla w(x_0)|<\theta<1$，则可取小球 $B_\rho(x_0)$ 使球内 $h>0$，球面上 $w>w(x_0)-\theta\rho$。对 $0<\varepsilon<(1-\theta)\rho$，球内用 $w$ 与 $w(x_0)+\varepsilon-|x-x_0|$ 的最大值替代 $w$，球外不变。所得函数仍在 $\mathcal C$，且使变分积分严格为正，矛盾。对 $-v$ 同理，结合几乎处处可微性即得第一式。取两个竞争者 $w(\cdot\pm te_i)$ 并将不等式相加，平移变量得
+On $\{h=0\}$ the first assertion holds by the locality of weak gradients. Suppose that $h(x_0)>0$, that $w$ is differentiable at $x_0$ and that $|\nabla w(x_0)|<\theta<1$. Then there is a small ball $B_\rho(x_0)$ such that $h>0$ in the ball and $w>w(x_0)-\theta\rho$ on the sphere. For $0<\varepsilon<(1-\theta)\rho$, replace $w$ inside the ball by the maximum of $w$ and $w(x_0)+\varepsilon-|x-x_0|$, and leave it unchanged outside. The resulting function is still in $\mathcal C$ and makes the variational integral strictly positive, a contradiction. The same argument applies to $-v$, and with differentiability almost everywhere this gives the first assertion. Now take the two competitors $w(\cdot\pm te_i)$, add the inequalities and translate the variable to get
 $$
  \int_T (h(x+te_i)-h(x))(w(x+te_i)-w(x))\,dx\ge0 .
 $$
-除以 $t^2$，用差商在 $L^2$ 中收敛，再对 $i$ 求和即得第二式。
+Dividing by $t^2$, using the convergence of difference quotients in $L^2$ and summing over $i$ gives the second assertion.
 
-## 2. 周期梯度不等式
+## 2. An inequality for periodic gradients
 
-定义
+Define
 $$
  N(Z,A)=\tfrac12\big(\langle \operatorname{cof}Z+Z,A\rangle
              -\|Z\|_F^2-\det Z\big).
 $$
-对每个 $F\subseteq\{1,2,3\}$，若 $i\in F$ 均满足 $|A_i|\le1$，令 $z_i=A_i$（$i\in F$），其余 $z_i$ 独立遍历单位球面。各类允许重叠。所有这样得到的 $Z$ 称为可容许的，令
+For each $F\subseteq\{1,2,3\}$ such that $|A_i|\le1$ for all $i\in F$, put $z_i=A_i$ ($i\in F$) and let the remaining $z_i$ range independently over the unit sphere. The classes are allowed to overlap. All matrices $Z$ obtained in this way are called admissible. Let
 $$
- L(A)=\max_{Z\ \text{可容许}} N(Z,A),\qquad P(A)=L(A)-\det A .
+ L(A)=\max_{Z\ \text{admissible}} N(Z,A),\qquad P(A)=L(A)-\det A .
 $$
-每类的最大值在其闭定义域上连续，因为剩余参数在固定紧集内变化。因此 $L$ 上半连续，且在没有单位长度行的矩阵处连续。注意 $N(A,A)=\det A$。
+The maximum over each class is continuous on its closed domain of definition, because the remaining parameters vary in a fixed compact set. Hence $L$ is upper semicontinuous, and it is continuous at every matrix that has no row of unit length. Note that $N(A,A)=\det A$.
 
-对 $p>3$ 和 $u\in W^{1,p}(T,\mathbb R^3)$ 有
+For $p>3$ and $u\in W^{1,p}(T,\mathbb R^3)$ we have
 $$
  \int_T P(Du)\ge0. \tag{2}
 $$
-事实上，$u$ 有连续代表。逐分量使用 (1)，所得 $Dw$ 对 $Du$ 几乎处处可容许。$\langle\operatorname{cof}Dw,Du\rangle$ 是三个将 $Dw$ 的一行换成 $Du$ 相应行的行列式之和。这三个行列式以及 $\det Dw,\det Du$ 在环面上积分均为零。对光滑周期函数，这是散度公式的结果，对 $W^{1,3}$ 函数由周期光滑逼近和三线性 Hölder 估计得到。故
+Indeed, $u$ has a continuous representative. Applying (1) to each component, we obtain $Dw$, which is admissible for $Du$ almost everywhere. The quantity $\langle\operatorname{cof}Dw,Du\rangle$ is the sum of the three determinants obtained by replacing one row of $Dw$ by the corresponding row of $Du$. These three determinants, as well as $\det Dw,\det Du$, have zero integral over the torus. For smooth periodic functions this follows from the divergence formula, and for $W^{1,3}$ functions from periodic smooth approximation and the trilinear Hölder estimate. Therefore
 $$
  \int_T P(Du)\ge\int_T[N(Dw,Du)-\det Du]
  =\tfrac12\sum_i\int_T\nabla w_i\cdot(\nabla u_i-\nabla w_i)\ge0 .
 $$
 
-## 3. 锐逐点上界
+## 3. A sharp pointwise upper bound
 
-**引理.** 若 $\det A>0$，则
+**Lemma.** If $\det A>0$, then
 $$
  L(A)\le
  \begin{cases}
@@ -77,18 +77,18 @@ $$
  \end{cases} \tag{3}
 $$
 
-**证明.** 右乘同一 $R\in SO(3)$ 保持可容许性与 $N$ 不变。由极分解 $A=SR$，可设 $A=S$ 对称正定。设其特征值为 $s=\sigma_1\ge r=\sigma_2\ge a=\sigma_3>0$，记
+**Proof.** Right multiplication by a common $R\in SO(3)$ preserves admissibility and $N$. By the polar decomposition $A=SR$ we may assume that $A=S$ is symmetric and positive definite. Let its eigenvalues be $s=\sigma_1\ge r=\sigma_2\ge a=\sigma_3>0$, and write
 $$
  J=\det S,\qquad M=S+\operatorname{cof}S,\qquad
  \mu_i=\sigma_i+\sigma_j\sigma_k\quad(\{i,j,k\}=\{1,2,3\}).
 $$
-$M$ 与 $S$ 有共同特征基，$\mu_i$ 是对应的特征值。以下 $e_i$ 仍指原坐标基。
+The matrices $M$ and $S$ have a common eigenbasis, and the $\mu_i$ are the corresponding eigenvalues. Below, $e_i$ still denotes the original coordinate basis.
 
-按固定行分类，只列出每组循环置换的一个代表。无固定行时
+We classify by the set of fixed rows and list only one representative of each family of cyclic permutations. With no fixed row,
 $$
  2N=\langle S,Z+\operatorname{cof}Z\rangle-3-\det Z .
 $$
-其余各类若可行，则
+For the other classes, when feasible,
 $$
 \begin{array}{c|c}
  F&\max 2N\\ \hline
@@ -97,70 +97,70 @@ $$
  \{1,2,3\}& 2J .
 \end{array} \tag{4}
 $$
-例如 $z_1=S_1$ 时，余子式配对中的第一项抵消 $\det Z$，其余两项之和为 $z_2\cdot(\operatorname{cof}S)_2+z_3\cdot(\operatorname{cof}S)_3$。若再固定 $z_2=S_2$，$z_2\cdot(\operatorname{cof}S)_2=J$。对自由单位行取最大值得 (4)。
+For example, when $z_1=S_1$, the first term in the cofactor pairing cancels $\det Z$, and the other two terms sum to $z_2\cdot(\operatorname{cof}S)_2+z_3\cdot(\operatorname{cof}S)_3$. If in addition $z_2=S_2$ is fixed, then $z_2\cdot(\operatorname{cof}S)_2=J$. Maximizing over the free unit rows gives (4).
 
-### 3a. 球面估计
+### 3a. Estimates on the sphere
 
-只在 $F=\varnothing$ 的情形，把 $S$ 与 $Z$ 同时换到 $S$ 的正交特征基，记变换后的 $Z$ 为 $W$。虽未必仍是单位行，但 $\|W\|_F^2=3$。记 $D=\det W$，$m_i=(W+\operatorname{cof}W)_{ii}$，则 $2N=\sum_i\sigma_i m_i-3-D$。我们证明
+Only in the case $F=\varnothing$, we express both $S$ and $Z$ in an orthonormal eigenbasis of $S$, and denote the transformed $Z$ by $W$. Its rows need not be unit vectors, but $\|W\|_F^2=3$. Write $D=\det W$ and $m_i=(W+\operatorname{cof}W)_{ii}$, so that $2N=\sum_i\sigma_i m_i-3-D$. We prove that
 $$
  |D|\le1,\qquad m_i\le2,\qquad m_i+m_j\le3+D\ (i\ne j),\qquad
  \sum_i m_i\le5+D. \tag{5}
 $$
-对奇异值平方取算术几何平均得第一式。二阶子式至多为相应子块的 Frobenius 范数平方的一半，故 $m_i\le W_{ii}+(3-W_{ii}^2)/2\le2$。令 $U=I-W$，则 $\|U\|_F^2=2\operatorname{tr}U$，行列式展开给出
+The first bound follows from the arithmetic–geometric mean inequality for the squares of the singular values. A second-order minor is at most half the squared Frobenius norm of the corresponding block, so $m_i\le W_{ii}+(3-W_{ii}^2)/2\le2$. Let $U=I-W$. Then $\|U\|_F^2=2\operatorname{tr}U$, and expanding the determinant gives
 $$
  \sum_i m_i-D=5-\|U\|_F^2+\det U.
 $$
-因 $\|U\|_F\le2\sqrt3$，有 $\det U\le\|U\|_F^3/(3\sqrt3)\le 2\|U\|_F^2/3$，得最后一式。
+Since $\|U\|_F\le2\sqrt3$, we have $\det U\le\|U\|_F^3/(3\sqrt3)\le 2\|U\|_F^2/3$, which gives the last bound.
 
-为证双项界，取带符号的奇异值分解 $W=U_1\operatorname{diag}(\zeta)V_1^t$，其中 $U_1,V_1\in SO(3)$。则 $W+\operatorname{cof}W$ 有相同的左右因子，中间对角矩阵的元素为 $n_i=\zeta_i+\zeta_j\zeta_k$。对秩二坐标投影用 von Neumann 迹不等式，$m_i+m_j$ 至多是最大的两个 $|n_\ell|$ 之和。重编号使这两项在前。将 $\zeta$ 各分量乘以 $\epsilon_1,\epsilon_2,\epsilon_1\epsilon_2$（$\epsilon_i=\pm1$），$n$ 会相应变号，$D$ 不变。故可取 $n_1,n_2\ge0$。只须在 $\sum\zeta_i^2=3$ 下证明，写 $t=\zeta_3,\ v=\zeta_1+\zeta_2$，
+To prove the two-term bound, take a signed singular value decomposition $W=U_1\operatorname{diag}(\zeta)V_1^t$ with $U_1,V_1\in SO(3)$. Then $W+\operatorname{cof}W$ has the same left and right factors, and the entries of the diagonal matrix in the middle are $n_i=\zeta_i+\zeta_j\zeta_k$. By the von Neumann trace inequality applied with a rank-two coordinate projection, $m_i+m_j$ is at most the sum of the two largest values of $|n_\ell|$. Renumber so that these two come first. Multiplying the components of $\zeta$ by $\epsilon_1,\epsilon_2,\epsilon_1\epsilon_2$ ($\epsilon_i=\pm1$) changes the signs of $n$ accordingly and leaves $D$ unchanged. We may therefore take $n_1,n_2\ge0$. It suffices to prove, under $\sum\zeta_i^2=3$ and with $t=\zeta_3,\ v=\zeta_1+\zeta_2$, that
 $$
  Q:=3+\zeta_1\zeta_2t-v(1+t)\ge0.
 $$
-若 $|t|\le1$，设 $u_i=1-\zeta_i$，则 $Q=\tfrac12\sum_i u_i^2+t u_1u_2\ge0$。若 $t<-1$，由 $|v|\le\sqrt{2(3-t^2)}\le2$ 与 $|1+t|\le\sqrt3-1<1$ 得 $v(1+t)\le2\le3+D$。若 $t>1$，代入 $2\zeta_1\zeta_2=v^2-3+t^2$，配方得
+If $|t|\le1$, put $u_i=1-\zeta_i$. Then $Q=\tfrac12\sum_i u_i^2+t u_1u_2\ge0$. If $t<-1$, then $|v|\le\sqrt{2(3-t^2)}\le2$ and $|1+t|\le\sqrt3-1<1$ give $v(1+t)\le2\le3+D$. If $t>1$, substitute $2\zeta_1\zeta_2=v^2-3+t^2$ and complete the square to get
 $$
  2tQ=(tv-1-t)^2+(t-1)^2(t^2+2t-1)\ge0.
 $$
-这就证明了 (5)。
+This proves (5).
 
 ### 3b. $s\le1$
 
-若 $F=\varnothing$，则
+If $F=\varnothing$, then
 $$
  2(J-N)=2\sigma_1\sigma_2\sigma_3+3+D-\sum_i\sigma_i m_i .
 $$
-固定 $W$ 后右端对每个 $\sigma_i$ 分别仿射。在 $[0,1]^3$ 的八个顶点，按非零坐标个数分别需 $3+D\ge0$、$3+D\ge m_i$、$3+D\ge m_i+m_j$、$5+D\ge\sum_i m_i$，均由 (5) 成立。故整个立方体上非负。
+For fixed $W$ the right-hand side is affine in each $\sigma_i$ separately. At the eight vertices of $[0,1]^3$ we need, according to the number of nonzero coordinates, $3+D\ge0$, $3+D\ge m_i$, $3+D\ge m_i+m_j$ and $5+D\ge\sum_i m_i$, all of which hold by (5). Hence the expression is nonnegative on the whole cube.
 
-若有固定行，由 $1+J-\mu_i=(1-\sigma_i)(1-\sigma_j\sigma_k)\ge0$ 得 $|Me_i|\le1+J$，代入 (4) 即得 $N\le J$。
+If there are fixed rows, then $1+J-\mu_i=(1-\sigma_i)(1-\sigma_j\sigma_k)\ge0$ gives $|Me_i|\le1+J$, and substituting in (4) gives $N\le J$.
 
 ### 3c. $s\ge1$
 
-写 $B=2s-2+ra/s$，目标为 $N\le B$。
+Write $B=2s-2+ra/s$. The goal is $N\le B$.
 
-**无固定行。** 置 $x=r/s,\ y=a/s$。有
+**No fixed row.** Put $x=r/s,\ y=a/s$. Then
 $$
  2(B-N)=s(4+2xy-m_1-xm_2-ym_3)-1+D .
 $$
-由 $m_i\le2$，括号至少为 $2(1-x)(1-y)\ge0$。固定 $x,y,W$，只需看 $s=1$，这正是 3b 的情形。
+Since $m_i\le2$, the bracket is at least $2(1-x)(1-y)\ge0$. For fixed $x,y,W$ it is therefore enough to consider $s=1$, which is the case treated in 3b.
 
-**全部固定。** 此时 $J\le1$ 由 Hadamard 不等式得到。因此 $J(1-s^{-2})\le2(s-1)$，即 $J\le B$。
+**All rows fixed.** In this case $J\le1$ by Hadamard's inequality. Hence $J(1-s^{-2})\le2(s-1)$, that is, $J\le B$.
 
-以下有一行或两行固定，因而 $a\le1$。有
+From now on one or two rows are fixed, and hence $a\le1$. We have
 $$
  \mu_1-\mu_2=(s-r)(1-a),\qquad
  \mu_1-\mu_3=(s-a)(1-r).
 $$
 
-**若 $r\le1$，** 则 $|M|=\mu_1=s+ra$。对 (4) 前两类分别用
+**If $r\le1$,** then $|M|=\mu_1=s+ra$. For the first two classes in (4) we use, respectively,
 $$
  B+1-\mu_1=(s-1)(1-ra/s)\ge0,\qquad
  2B+1-J-\mu_1=(s-1)[3-ra(1+2/s)]\ge0.
 $$
 
-**若 $r>1$ 且只固定第一行，** 记 $n$ 为 $e_1$ 在特征基中的坐标，$q=n_1^2+n_2^2$。由 $|Se_1|\le1$ 得
+**If $r>1$ and only the first row is fixed,** let $n$ be the coordinates of $e_1$ in the eigenbasis and $q=n_1^2+n_2^2$. From $|Se_1|\le1$ we get
 $$
  q(r^2-a^2)\le1-a^2 .
 $$
-此时 $\mu_3\ge\mu_1\ge\mu_2$，且 $\mu_3^2-\mu_2^2=(s^2-1)(r^2-a^2)$。故
+Here $\mu_3\ge\mu_1\ge\mu_2$ and $\mu_3^2-\mu_2^2=(s^2-1)(r^2-a^2)$. Hence
 $$
 \begin{aligned}
  |Me_2|^2+|Me_3|^2
@@ -170,120 +170,120 @@ $$
  &=2s^2+4sra+r^2a^2+r^2+a^2-1=:T(r).
 \end{aligned}
 $$
-这也包括 $a=1$，此时 $q=0$。由 Cauchy 不等式，只须 $G(r)=2(2s-1+ra/s)^2-T(r)\ge0$。固定 $s,a$，二次项系数为 $2a^2/s^2-a^2-1\le a^2-1\le0$，只看 $[1,s]$ 两端即可。直接计算得
+This includes the case $a=1$, where $q=0$. By Cauchy's inequality it suffices to show that $G(r)=2(2s-1+ra/s)^2-T(r)\ge0$. For fixed $s,a$ the coefficient of the quadratic term is $2a^2/s^2-a^2-1\le a^2-1\le0$, so only the two endpoints of $[1,s]$ need to be checked. A direct computation gives
 $$
 \begin{aligned}
  G(1)&=2[(2s-1+a/s)^2-(s+a)^2]\ge0,\\
  G(s)&=(1-a)(s-1)[(5+a)s-3+a]\ge0.
 \end{aligned}
 $$
-第一式用了 $2s-1+a/s-(s+a)=(s-1)(1-a/s)$。
+The first line uses $2s-1+a/s-(s+a)=(s-1)(1-a/s)$.
 
-**若 $r>1$ 且固定前两行，** 则 $|M|=\mu_3=a+sr$。由 $|Se_3|\le s$ 得 $r^2+a^2\le |Se_1|^2+|Se_2|^2\le2$，故 $r+a\le2$。令
+**If $r>1$ and the first two rows are fixed,** then $|M|=\mu_3=a+sr$. From $|Se_3|\le s$ we get $r^2+a^2\le |Se_1|^2+|Se_2|^2\le2$, and hence $r+a\le2$. Let
 $$
  H=3-a-(1+a)r\ge 3-a-(1+a)(2-a)=(1-a)^2 .
 $$
-代入 (4)，余量满足
+Substituting in (4), the margin satisfies
 $$
  2B+1-J-\mu_3
  =(r-1)H+(s-r)(H+1+a-2a/s)\ge0,
 $$
-因为 $1+a-2a/s\ge1-a$。这就完成了 (3) 的证明。$\square$
+because $1+a-2a/s\ge1-a$. This completes the proof of (3). $\square$
 
-## 4. 尺度积分
+## 4. Integration over scales
 
-对 $p>3$ 定义
+For $p>3$ define
 $$
  E_p(A)=\int_0^\infty t^{p-1} P(A/t)\,dt .
 $$
-先对所有矩阵验证收敛性。在 $A=0$ 处，若有一、二、三行作为自由单位行，则各类 $N$ 的最大值依次为 $-1/2,-1,-1$。全固定时 $N=\det A$。由有限个分支的连续性，存在 $\delta>0$ 使 $|A|\le\delta$ 时 $P(A)=0$。可容许矩阵各行长度至多为 $1$，故 $|P(A)|\le C(1+|A|^3)$。对紧区间 $I=[p_0,p_1]\subset(3,\infty)$ 和 $p\in I$ 有
+We first check convergence for all matrices. At $A=0$, if one, two or three rows are free unit rows, the maximum of $N$ over the corresponding class is $-1/2,-1,-1$, respectively. When all rows are fixed, $N=\det A$. By continuity of the finitely many branches there is $\delta>0$ such that $P(A)=0$ whenever $|A|\le\delta$. The rows of an admissible matrix have length at most $1$, so $|P(A)|\le C(1+|A|^3)$. For a compact interval $I=[p_0,p_1]\subset(3,\infty)$ and $p\in I$ we have
 $$
  \int_0^\infty t^{p-1}|P(A/t)|\,dt
  \le C\int_0^{|A|/\delta}(t^{p-1}+|A|^3t^{p-4})\,dt
  \le C_I |A|^p. \tag{6}
 $$
-于是对 $u\in W^{1,p}(T,\mathbb R^3)$，将 (2) 用于 $u/t$ 后由 Fubini 定理得到
+Hence for $u\in W^{1,p}(T,\mathbb R^3)$, applying (2) to $u/t$ and using Fubini's theorem gives
 $$
  \int_T E_p(Du)\ge0. \tag{7}
 $$
 
-换元给出 $E_p(\lambda A)=\lambda^p E_p(A)$，$\lambda\ge0$。对固定 $A$，除去至多三个正数 $t=|A_i|$，$P(\cdot/t)$ 在 $A$ 连续。在 $|A|\le R$ 时，积分支撑在 $t\le R/\delta$，零附近由 $C_R t^{p_0-4}$ 控制，其余部分一致有界。故 $(p,A)\mapsto E_p(A)$ 联合连续。
+A change of variables gives $E_p(\lambda A)=\lambda^p E_p(A)$ for $\lambda\ge0$. For fixed $A$, except for at most three positive numbers $t=|A_i|$, the function $P(\cdot/t)$ is continuous at $A$. For $|A|\le R$ the integrand is supported in $t\le R/\delta$, is dominated near zero by $C_R t^{p_0-4}$, and is uniformly bounded elsewhere. Hence $(p,A)\mapsto E_p(A)$ is jointly continuous.
 
-现在设 $|A|^3\le K\det A$。若 $s=|A|>0$，则 $d=\det A/s^3\in[1/K,1]$。在 $t\ge s$ 时，(3) 和全固定选择给出 $P(A/t)=0$。在 $0<t<s$ 时，(3) 给出
+Now let $|A|^3\le K\det A$. If $s=|A|>0$, then $d=\det A/s^3\in[1/K,1]$. For $t\ge s$, (3) and the choice with all rows fixed give $P(A/t)=0$. For $0<t<s$, (3) gives
 $$
  P(A/t)\le (2+d)s/t-2-ds^3/t^3.
 $$
-故
+Hence
 $$
  E_p(A)\le s^p\left(\frac{2+d}{p-1}-\frac2p-\frac d{p-3}\right)
  =-\frac{2[pd-(p-3)]}{p(p-1)(p-3)}s^p . \tag{8}
 $$
-因 $pd-(p-3)\ge 3-p(K-1)/K$，对每个紧区间 $I\subset(3,P_K)$ 有一致的 $c_I>0$（允许依赖 $K$）使
+Since $pd-(p-3)\ge 3-p(K-1)/K$, for every compact interval $I\subset(3,P_K)$ there is a uniform $c_I>0$ (allowed to depend on $K$) such that
 $$
  E_p(A)\le -c_I |A|^p\qquad(p\in I,\ |A|^3\le K\det A). \tag{9}
 $$
-这也涵盖 $A=0$。对特征值为 $(s,s,ds)$ 的正定矩阵，$t<s$ 时取 $Z=I_3$ 即达到逐点上界，因而 (8) 取等。
+This also covers $A=0$. For a positive definite matrix with eigenvalues $(s,s,ds)$, the choice $Z=I_3$ attains the pointwise upper bound when $t<s$, so equality holds in (8).
 
-## 5. 局部化与指数提升
+## 5. Localization and improvement of the exponent
 
-固定 $I\subset(3,P_K)$ 如上。由联合连续性和正齐次性，对任意矩阵 $A,Y$ 有
+Fix $I\subset(3,P_K)$ as above. By joint continuity and positive homogeneity, for all matrices $A,Y$,
 $$
  E_p(A+Y)\le E_p(A)+\tfrac12 c_I|A|^p+C_I|Y|^p\qquad(p\in I).
 $$
-事实上，$A\ne0$ 且 $|Y|\le\rho |A|$ 时除以 $|A|$ 归一化，在紧集上用一致连续性选小 $\rho>0$。其余情形用 (6) 即可。
+Indeed, when $A\ne0$ and $|Y|\le\rho |A|$, normalize by dividing by $|A|$ and choose a small $\rho>0$ by uniform continuity on a compact set. The remaining cases follow from (6).
 
-取球 $B\Subset\Omega$，$0\le\eta\in C_c^\infty(B)$，$b\in\mathbb R^3$。对 $p\in I$，若已知 $f\in W^{1,p}_{\rm loc}$，将 $u=\eta(f-b)$ 延零到足够大的环面。令
+Take a ball $B\Subset\Omega$, $0\le\eta\in C_c^\infty(B)$ and $b\in\mathbb R^3$. For $p\in I$, if $f\in W^{1,p}_{\rm loc}$ is already known, extend $u=\eta(f-b)$ by zero to a sufficiently large torus. Let
 $$
  A=\eta Df,\qquad Y=(f-b)\otimes\nabla\eta,\qquad Du=A+Y.
 $$
-在 (7) 中用上述扰动界，再对 $A$ 用 (9)，得到
+Using the perturbation bound above in (7), and then (9) for $A$, we obtain
 $$
  \int_B\eta^p|Df|^p\le C_I\int_B|f-b|^p|\nabla\eta|^p. \tag{10}
 $$
-此处无需 $Du$ 保持定向，外伸缩条件只用于 $A$。
+Here $Du$ need not be orientation preserving. The outer dilatation condition is used only for $A$.
 
-在 $p=3$ 时，直接由 $\int_B\det Du=0$ 证明 (10)。因 $Y$ 秩至多一，
+For $p=3$ we prove (10) directly from $\int_B\det Du=0$. Since $Y$ has rank at most one,
 $$
  \det Du=\eta^3\det Df+\eta^2\langle\operatorname{cof}Df,Y\rangle .
 $$
-记 $X=\|\eta |Df|\|_{L^3(B)}$。由 $|\operatorname{cof}Df|\le|Df|^2$、外伸缩条件和 Hölder 不等式，
+Write $X=\|\eta |Df|\|_{L^3(B)}$. By $|\operatorname{cof}Df|\le|Df|^2$, the outer dilatation condition and Hölder's inequality,
 $$
  X^3\le K\int_B\eta^3\det Df
  \le KX^2\|\,|f-b|\,|\nabla\eta|\,\|_{L^3(B)} .
 $$
-故 (10) 在 $p=3$ 以常数 $K^3$ 成立。
+Hence (10) holds for $p=3$ with constant $K^3$.
 
-令
+Let
 $$
  m=\sup\{p\in[3,P_K):f\in W^{1,p}_{\rm loc}(\Omega,\mathbb R^3)\}.
 $$
-若 $m<P_K$，则 $f\in W^{1,m}_{\rm loc}$ 且 (10) 在 $m$ 成立。事实上，$m=3$ 已证。若 $m>3$，取 $3<p_0<m<p_1<P_K$，令 $I=[p_0,p_1]$。由局部有限测度，对每个 $p\in[p_0,m)$ 均可用 (10)。又 $f\in W^{1,3}_{\rm loc}$ 蕴含 $f$ 局部属于每一有限次 $L^v$，这由先降到略低于 $3$ 的指数再用 Sobolev 嵌入得到。故固定截断时 (10) 右侧随 $p\uparrow m$ 一致有界。令 $\eta$ 在同心半径减半的球 $B/2$ 上等于 $1$，用 Fatou 引理得 $Df\in L^m(B/2)$。遍历所有球，再在 $p=m$ 应用 (10) 即可。
+If $m<P_K$, then $f\in W^{1,m}_{\rm loc}$ and (10) holds at $m$. Indeed, the case $m=3$ has been proved. If $m>3$, take $3<p_0<m<p_1<P_K$ and let $I=[p_0,p_1]$. Since the measure is locally finite, (10) is available for every $p\in[p_0,m)$. Moreover, $f\in W^{1,3}_{\rm loc}$ implies that $f$ is locally in $L^v$ for every finite exponent, as one sees by first lowering the exponent to slightly below $3$ and then using the Sobolev embedding. Hence, for a fixed cutoff, the right-hand side of (10) stays uniformly bounded as $p\uparrow m$. Let $\eta$ equal $1$ on the concentric ball $B/2$ of half the radius. Fatou's lemma gives $Df\in L^m(B/2)$. Letting the ball range over all balls, and then applying (10) at $p=m$, proves the claim.
 
-现在取 $b=f_B$ 为球平均，选上述截断使 $|\nabla\eta|\le C/\operatorname{rad}(B)$。置 $q=3m/(3+m)\in[3/2,3)$，则 $3q/(3-q)=m$。由 (10) 和 Sobolev–Poincaré 不等式，
+Now take $b=f_B$ to be the average over the ball, and choose the above cutoff with $|\nabla\eta|\le C/\operatorname{rad}(B)$. Put $q=3m/(3+m)\in[3/2,3)$, so that $3q/(3-q)=m$. By (10) and the Sobolev–Poincaré inequality,
 $$
  \left(\langle |Df|^m\rangle_{B/2}\right)^{1/m}
  \le \frac C{\operatorname{rad}(B)}\left(\langle |f-f_B|^m\rangle_B\right)^{1/m}
  \le C'\left(\langle |Df|^q\rangle_B\right)^{1/q}.
 $$
-这里 $\langle g\rangle_B=|B|^{-1}\int_B g$，常数与球无关。对 $h=|Df|^q$、$\gamma=m/q>1$，有 $h\in L^\gamma_{\rm loc}$ 且
+Here $\langle g\rangle_B=|B|^{-1}\int_B g$, and the constants do not depend on the ball. For $h=|Df|^q$ and $\gamma=m/q>1$ we have $h\in L^\gamma_{\rm loc}$ and
 $$
  \left(\langle h^\gamma\rangle_{B/2}\right)^{1/\gamma}\le (C')^q\langle h\rangle_B .
 $$
-带放大球的局部 Gehring 引理 [3, Theorem 5.16] 在每个固定的球 $B_0\Subset\Omega$ 的所有子球上适用，所得增益只依赖维数、$\gamma$ 和 $(C')^q$。因此某个统一的 $\varepsilon>0$ 使 $Df\in L^{m+\varepsilon}_{\rm loc}$。缩小 $\varepsilon$ 使 $m+\varepsilon<P_K$，得到与 $m$ 定义的矛盾。故 $m=P_K$，由局部包含关系得到定理中的全部指数。
+The local Gehring lemma with enlarged balls [3, Theorem 5.16] applies on all sub-balls of each fixed ball $B_0\Subset\Omega$, and the resulting gain depends only on the dimension, $\gamma$ and $(C')^q$. Hence there is a uniform $\varepsilon>0$ such that $Df\in L^{m+\varepsilon}_{\rm loc}$. Decreasing $\varepsilon$ so that $m+\varepsilon<P_K$ contradicts the definition of $m$. Therefore $m=P_K$, and the local inclusions give all exponents in the theorem.
 
-## 6. 端点
+## 6. The endpoint
 
-在单位球上取 $\alpha=1/K$，$f(x)=|x|^{\alpha-1}x$，$f(0)=0$。令 $r=|x|>0$。切向奇异值均为 $r^{\alpha-1}$，径向为 $\alpha r^{\alpha-1}$，故 $\det Df=\alpha r^{3(\alpha-1)}$，外伸缩取等号。挖去小球分部积分，内边界项为 $O(r^{2+\alpha})$，故经典导数给出弱导数。其 $p$ 次积分在原点附近正比于
+On the unit ball take $\alpha=1/K$, $f(x)=|x|^{\alpha-1}x$ and $f(0)=0$. Let $r=|x|>0$. The tangential singular values are both $r^{\alpha-1}$ and the radial one is $\alpha r^{\alpha-1}$, so $\det Df=\alpha r^{3(\alpha-1)}$ and equality holds in the outer dilatation condition. Remove a small ball and integrate by parts. The inner boundary term is $O(r^{2+\alpha})$, so the classical derivative is the weak derivative. Near the origin the integral of its $p$-th power is proportional to
 $$
  \int_0^{1/2} r^{2-p(1-\alpha)}\,dr .
 $$
-在 $p=3$ 时有限，在 $p=P_K$ 时对数发散。即使要求同胚，强可积端点仍不成立。$\square$
+This is finite at $p=3$ and diverges logarithmically at $p=P_K$. Even if one requires a homeomorphism, strong integrability at the endpoint fails. $\square$
 
-## 参考文献
+## References
 
-1. A. Agazzi 等，[Sharp Higher Integrability Theory, Part I. The $L^p$-norm of the Beurling–Ahlfors transform](https://arxiv.org/pdf/2609.28311v2)，arXiv:2609.28311v2，pp. 1–4。
-2. G. J. Martin，[The Theory of Quasiconformal Mappings in Higher Dimensions, I](https://arxiv.org/pdf/1311.0899#page=26)，§§4、6，特别是式 (6.1) 和 Theorem 6.2 后的猜想。该猜想容许初始指数仅为某个 $q>3K/(K+1)$，本文没有处理全部低于 $3$ 的初始指数。
-3. B. Yan，[Existence and Regularity Theory for Nonlinear Elliptic Systems and Multiple Integrals in the Calculus of Variations](https://users.math.msu.edu/users/yanb/full-notes.pdf#page=82)，§5.5，Theorem 5.16，p. 78。这里使用的是 Giaquinta–Modica 的放大球版本。
-4. A. Doležalová, I. Kangasniemi, J. Onninen，[Mappings of generalized finite distortion and continuity](https://arxiv.org/pdf/2210.14141#page=4)，arXiv:2210.14141，式 (1.6)。
-5. K. Astala，[Area distortion of quasiconformal mappings](https://doi.org/10.1007/BF02392568)，Acta Math. 173 (1994)，37–60。
-6. F. W. Gehring，[The $L^p$-integrability of the partial derivatives of a quasiconformal mapping](https://doi.org/10.1007/BF02392268)，Acta Math. 130 (1973)，265–277。
+1. A. Agazzi et al., [Sharp Higher Integrability Theory, Part I. The $L^p$-norm of the Beurling–Ahlfors transform](https://arxiv.org/pdf/2609.28311v2), arXiv:2609.28311v2, pp. 1–4.
+2. G. J. Martin, [The Theory of Quasiconformal Mappings in Higher Dimensions, I](https://arxiv.org/pdf/1311.0899#page=26), §§4, 6, in particular Eq. (6.1) and the conjecture after Theorem 6.2. That conjecture allows the initial exponent to be only some $q>3K/(K+1)$. This paper does not treat all initial exponents below $3$.
+3. B. Yan, [Existence and Regularity Theory for Nonlinear Elliptic Systems and Multiple Integrals in the Calculus of Variations](https://users.math.msu.edu/users/yanb/full-notes.pdf#page=82), §5.5, Theorem 5.16, p. 78. We use the Giaquinta–Modica version with enlarged balls.
+4. A. Doležalová, I. Kangasniemi, J. Onninen, [Mappings of generalized finite distortion and continuity](https://arxiv.org/pdf/2210.14141#page=4), arXiv:2210.14141, Eq. (1.6).
+5. K. Astala, [Area distortion of quasiconformal mappings](https://doi.org/10.1007/BF02392568), Acta Math. 173 (1994), 37–60.
+6. F. W. Gehring, [The $L^p$-integrability of the partial derivatives of a quasiconformal mapping](https://doi.org/10.1007/BF02392268), Acta Math. 130 (1973), 265–277.
