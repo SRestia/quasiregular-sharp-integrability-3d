@@ -2,6 +2,8 @@
 
 **Status:** complete proof with a verification record. Not peer reviewed. No Lean formalization.
 
+> [Project difficulty · v2](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md)　 **103.8 · 6-low**　 ·　 Outside the two-point boundary band
+
 Let $\Omega\subset\mathbb R^3$ be open, $K>1$, and let $f\in W^{1,3}_{\mathrm{loc}}(\Omega,\mathbb R^3)$ satisfy $|Df|^3\le K\det Df$ almost everywhere, where $|\cdot|$ is the operator norm. The paper proves
 
 $$
@@ -31,6 +33,14 @@ The paper is in English. Version 1.1 (27 December 2026) translates version 1.0, 
 GPT reviewed the whole proof independently of its author and accepted it, with one wording repair in §3 that is included here. `verification/check_lemma.py` verifies the algebraic identities of §3 symbolically and searches numerically for a counterexample to the pointwise bound. The script is an aid, not part of the proof. See [verification/README.md](verification/README.md).
 
 ## Difficulty in our project
+
+**[v2 · S19](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md#收藏册怎样读) · 2026-12-30**　**103.8 · 6-low** · Claude 105.2 · GPT 102.5. Outside the two-point boundary band.
+
+The card concerns the sharp exponent for outer dilatation in dimension three.
+
+The rating estimates the difficulty of the full original problem before a solution. It does not certify the proof or establish priority. Scores on the two scales are not directly comparable.
+
+### Original rating and scale (v1, historical)
 
 In our project this problem is rated **105/120, layer 6-low**. This is the screening score; it rates the outer-dilatation conjecture in dimension three as it stood before it was solved.
 
